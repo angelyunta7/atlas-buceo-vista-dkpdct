@@ -478,5 +478,37 @@
       "addedCells": 117,
       "raisedCells": 195
     }
+  },
+  "mobula": {
+    "doi": "10.15468/dl.q7kvjf",
+    "records": 2138,
+    "excludedEdna": 40,
+    "generated": "2026-11-30",
+    "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
+    "obis": {
+      "records": 653,
+      "excludedNcOrUnknown": 1127,
+      "excludedEdna": 113,
+      "datasets": 26,
+      "generated": "2026-11-30",
+      "addedCells": 22,
+      "raisedCells": 8
+    }
+  },
+  "sardine": {
+    "doi": "10.15468/dl.x9d5v6",
+    "records": 99878,
+    "excludedEdna": 1779,
+    "generated": "2026-11-30",
+    "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
+    "obis": {
+      "records": 89728,
+      "excludedNcOrUnknown": 20692,
+      "excludedEdna": 1787,
+      "datasets": 90,
+      "generated": "2026-11-30",
+      "addedCells": 67,
+      "raisedCells": 74
+    }
   }
 }
