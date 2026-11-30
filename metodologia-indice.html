@@ -16,39 +16,103 @@
   table { border-collapse: collapse; width: 100%; font-size: 14px; } td, th { border-bottom: 1px solid var(--line); padding: 6px 4px; text-align: left; vertical-align: top; }
   code { font-family: "IBM Plex Mono", monospace; font-size: 14px; color: var(--acc); }
   a { color: var(--acc); }
+  section + section { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 32px; }
+  nav a { display: inline-block; padding: 6px 0; }
 </style>
 </head>
 <body>
 <main>
+<nav class="muted" aria-label="ES / FR / EN"><a href="#es" lang="es">Español</a> · <a href="#fr" lang="fr">Français</a> · <a href="#en" lang="en">English</a></nav>
+<section id="es" lang="es">
 <h1>Índice DiveWhen por punto de buceo</h1>
-<p class="box"><b>Índice interno orientativo calculado por DiveWhen; no es una probabilidad ni garantiza avistamientos.</b> Es una guía de datos y opiniones, no asesoramiento de seguridad.</p>
-
+<p class="box"><b>Índice interno orientativo calculado por DiveWhen; no es una probabilidad ni garantiza avistamientos.</b> Es una guía de datos y opiniones, no asesoramiento de seguridad. Sigue siempre las normas locales y las indicaciones del centro y del guía.</p>
 <h2>Qué mide</h2>
-<p>Una nota de 0 a 95 para cada <b>punto × especie × mes</b>. Las bandas son <b>Alto</b> (65 o más), <b>Medio</b> (40-64) y <b>Bajo</b> (menos de 40). Las zonas se ordenan por su mejor punto, nunca por la media de la zona o del país.</p>
-
+<p>Una nota de 0 a 95 para cada <b>punto × especie × mes</b>, redondeada al entero. Con la nota redondeada, las bandas son <b>Alto</b> (65 o más), <b>Medio</b> (40-64) y <b>Bajo</b> (menos de 40). Las zonas se ordenan por su mejor punto, nunca por la media de la zona o del país.</p>
 <h2>Cómo se calcula</h2>
 <table>
 <tr><th>Parte</th><th>Peso</th><th>Qué es</th></tr>
-<tr><td>Temporada publicada</td><td>45 %</td><td>Media de las fuentes enlazadas: 1 si el mes es temporada alta, 0,5 si es posible y 0 si no la citan.</td></tr>
+<tr><td>Temporada publicada</td><td>45 %</td><td>Media de las fuentes que dan meses: 1 si el mes es temporada alta, 0,5 si es posible y 0 si no lo citan.</td></tr>
+<tr><td>Registros del mes</td><td>25 %</td><td>Registros de GBIF de la especie entre todos los registros de ese mes y lugar, para corregir que unos meses tengan más observadores. Se compara con el mejor mes del punto y, con menos de 100 registros, pesa menos.</td></tr>
+<tr><td>Constancia</td><td>15 %</td><td>Años distintos con registros en ese mes, entre los años con registros de la especie en el punto (10 como máximo).</td></tr>
 <tr><td>Fuentes que coinciden</td><td>15 %</td><td>Cuántas fuentes incluyen el mes, hasta 3.</td></tr>
-<tr><td>Registros del mes</td><td>25 %</td><td>Registros públicos de GBIF a 10 km o menos. Se divide entre todos los registros de ese mes y lugar, para corregir que unos meses tengan más observadores, y se compara con el mejor mes del punto. Con pocos registros pesa menos.</td></tr>
-<tr><td>Constancia</td><td>15 %</td><td>En cuántos años distintos hay registros en ese mes.</td></tr>
 </table>
-<p>Si un punto tiene menos de 10 registros públicos de la especie, solo cuentan las fuentes: un 75 % la temporada y un 25 % el número de fuentes que coinciden. En ese caso el índice no pasa de 80 y se indica «según fuentes publicadas». Los puntos con alimentación artificial no pasan de 60.</p>
-
+<p>Con menos de 10 registros de la especie en el punto solo cuentan las fuentes: un 75 % la temporada y un 25 % las que coinciden. En ese caso el índice no pasa de 80 y se indica «según fuentes publicadas». Si hay cebo o alimentación artificial para esa especie, no pasa de 60.</p>
+<h2>Qué registros se cuentan</h2>
+<p>Solo registros de GBIF con licencia CC0 o CC BY y coordenadas a 10 km o menos del punto. Quedan fuera el marcaje, el ADN ambiental y los registros que declaran más de 10 km de incertidumbre. Los que no declaran la incertidumbre se cuentan. Si el punto indica una especie concreta, se cuenta esa; si no, las del grupo.</p>
+<h2>Qué meses se aceptan</h2>
+<p>Los que da una fuente para la especie. Algunas fuentes hablan de una zona más amplia; cuando es así, intentamos decirlo en la nota. «Todo el año» sin un pico cuenta como posible. Tratamos igual los meses de campaña de un estudio y lo indicamos. Los meses que solo reflejan buen mar, anidación en la playa o un calendario legal no deben contar como encuentros en el agua. Las fuentes de los puntos más antiguos aún se están revisando.</p>
 <h2>Límites</h2>
 <ul>
 <li>Los pesos son una elección editorial, no un modelo calibrado.</li>
-<li>Los sitios más visitados tienen más registros. Repartir entre todos los registros del lugar lo corrige solo en parte.</li>
+<li>Los sitios más visitados tienen más registros. Dividir entre todos los registros lo corrige solo en parte, y con pocos registros un mes puede destacar por casualidad.</li>
 <li>El radio de 10 km puede mezclar puntos vecinos.</li>
+<li>Algunas coordenadas son aproximadas y algunos meses vienen solo de operadores, oficinas de turismo o prensa; el tipo de cada fuente aparece en la lista.</li>
+<li>Las normas cambian: confírmalas antes de ir.</li>
 </ul>
-
 <h2>Fuentes</h2>
-<p>Registros: <a href="https://www.gbif.org" rel="noopener">GBIF.org</a>, con la licencia de cada conjunto (CC0 o CC BY). Temporadas: cada punto enlaza sus fuentes, con organismo, autor y fecha. Los textos son resúmenes propios.</p>
-
-<p class="muted" lang="fr"><b>FR</b> · Indice interne indicatif calculé par DiveWhen ; ce n'est pas une probabilité et il ne garantit aucune observation. Il combine la saison publiée (45 %), l'accord des sources (15 %), les données GBIF du mois à 10 km ou moins rapportées à l'effort (25 %) et leur régularité (15 %).</p>
-<p class="muted" lang="en"><b>EN</b> · Internal indicative index computed by DiveWhen; it is not a probability and does not guarantee sightings. It combines the published season (45%), agreement between sources (15%), GBIF records for the month within 10 km relative to effort (25%) and their consistency across years (15%).</p>
+<p>Registros: <a href="https://www.gbif.org" rel="noopener">GBIF.org</a> (consulta a la API; la fecha se guarda con los datos). Temporadas: cada punto tiene una lista desplegable con todas sus fuentes, con enlace, organismo, tipo y fecha, y el autor cuando consta. Los textos son resúmenes propios.</p>
 <p><a href="./">← Volver al atlas</a></p>
+</section>
+<section id="fr" lang="fr">
+<h1>Indice DiveWhen par site de plongée</h1>
+<p class="box"><b>Indice interne indicatif calculé par DiveWhen ; ce n'est pas une probabilité et il ne garantit aucune observation.</b> C'est un guide de données et d'avis, pas un conseil de sécurité. Suivez toujours les règles locales et les consignes du centre et du guide.</p>
+<h2>Ce qu'il mesure</h2>
+<p>Une note de 0 à 95 pour chaque <b>site × espèce × mois</b>, arrondie à l'entier. À partir de la note arrondie, les niveaux sont <b>Élevé</b> (65 ou plus), <b>Moyen</b> (40-64) et <b>Faible</b> (moins de 40). Les zones sont classées selon leur meilleur site, jamais selon la moyenne de la zone ou du pays.</p>
+<h2>Mode de calcul</h2>
+<table>
+<tr><th>Élément</th><th>Poids</th><th>Définition</th></tr>
+<tr><td>Saison publiée</td><td>45 %</td><td>Moyenne des sources qui donnent des mois : 1 en haute saison, 0,5 si le mois est possible, 0 s'il n'est pas cité.</td></tr>
+<tr><td>Données du mois</td><td>25 %</td><td>Données GBIF de l'espèce rapportées à toutes les données du mois et du lieu, pour corriger les différences de nombre d'observateurs. Le résultat est comparé au meilleur mois du site et pèse moins en dessous de 100 données.</td></tr>
+<tr><td>Régularité</td><td>15 %</td><td>Nombre d'années avec des données ce mois-là, rapporté aux années avec des données de l'espèce sur le site (10 au maximum).</td></tr>
+<tr><td>Sources concordantes</td><td>15 %</td><td>Nombre de sources qui citent le mois, jusqu'à 3.</td></tr>
+</table>
+<p>Avec moins de 10 données de l'espèce sur le site, seules les sources comptent : 75 % pour la saison et 25 % pour les sources concordantes. L'indice ne dépasse alors pas 80 et la mention « d'après des sources publiées » s'affiche. En cas d'appâtage ou de nourrissage pour cette espèce, il ne dépasse pas 60.</p>
+<h2>Données prises en compte</h2>
+<p>Uniquement les données GBIF sous licence CC0 ou CC BY, avec des coordonnées à 10 km ou moins du site. Le marquage, l'ADN environnemental et les données dont l'incertitude déclarée dépasse 10 km sont exclus. Celles sans incertitude déclarée sont comptées. Si le site indique une espèce précise, seule celle-ci est comptée ; sinon, celles du groupe.</p>
+<h2>Mois acceptés</h2>
+<p>Ceux qu'une source donne pour l'espèce. Certaines sources portent sur une zone plus large ; dans ce cas, nous essayons de le préciser dans la note. « Toute l'année » sans pic compte comme possible. Nous faisons de même pour les mois de campagne d'une étude, en le signalant. Les mois qui ne reflètent qu'une mer calme, la ponte sur la plage ou un calendrier légal ne doivent pas compter comme des rencontres dans l'eau. Les sources des sites les plus anciens sont encore en cours de révision.</p>
+<h2>Limites</h2>
+<ul>
+<li>Les poids sont un choix éditorial, pas un modèle calibré.</li>
+<li>Les sites les plus fréquentés ont plus de données. La division par l'ensemble des données ne corrige cela qu'en partie, et avec peu de données un mois peut ressortir par hasard.</li>
+<li>Le rayon de 10 km peut mélanger des sites voisins.</li>
+<li>Certaines coordonnées sont approximatives et certains mois viennent seulement d'opérateurs, d'offices de tourisme ou de la presse ; le type de chaque source figure dans la liste.</li>
+<li>Les règles changent : vérifiez-les avant de partir.</li>
+</ul>
+<h2>Sources</h2>
+<p>Données : <a href="https://www.gbif.org" rel="noopener">GBIF.org</a> (requête à l'API ; la date est enregistrée avec les données). Saisons : chaque site a une liste déroulante de toutes ses sources, avec lien, organisme, type et date, ainsi que l'auteur s'il est connu. Les textes sont nos propres résumés.</p>
+<p><a href="./">← Retour à l'atlas</a></p>
+</section>
+<section id="en" lang="en">
+<h1>DiveWhen index by dive site</h1>
+<p class="box"><b>Internal indicative index computed by DiveWhen; it is not a probability and does not guarantee sightings.</b> This is a guide based on data and opinions, not safety advice. Always follow local rules and the instructions of your dive centre and guide.</p>
+<h2>What it measures</h2>
+<p>A score from 0 to 95 for each <b>site × species × month</b>, rounded to a whole number. Based on the rounded score, the bands are <b>High</b> (65 or more), <b>Medium</b> (40-64) and <b>Low</b> (under 40). Areas are ranked by their best site, never by the area or country average.</p>
+<h2>How it is computed</h2>
+<table>
+<tr><th>Part</th><th>Weight</th><th>What it is</th></tr>
+<tr><td>Published season</td><td>45%</td><td>Average of the sources that give months: 1 if the month is high season, 0.5 if possible and 0 if not mentioned.</td></tr>
+<tr><td>Records for the month</td><td>25%</td><td>GBIF records of the species as a share of all records for that month and place, to correct for some months having more observers. This is compared with the site’s best month and counts for less below 100 records.</td></tr>
+<tr><td>Consistency</td><td>15%</td><td>Number of different years with records in that month, out of the years with records of the species at the site (10 at most).</td></tr>
+<tr><td>Agreeing sources</td><td>15%</td><td>How many sources include the month, up to 3.</td></tr>
+</table>
+<p>With fewer than 10 records of the species at the site, only the sources count: 75% for the season and 25% for agreeing sources. The index is then capped at 80 and marked “from published sources”. If that species is baited or fed, it is capped at 60.</p>
+<h2>Which records count</h2>
+<p>Only GBIF records under a CC0 or CC BY licence with coordinates within 10 km of the site. Tagging, environmental DNA and records with a stated uncertainty above 10 km are excluded. Records with no stated uncertainty are counted. If the site names a particular species, only that one is counted; otherwise, those in the group.</p>
+<h2>Which months are accepted</h2>
+<p>Those a source gives for the species. Some sources cover a wider area; when they do, we try to say so in the note. “All year” with no peak counts as possible. We treat a study’s field months the same way and say so. Months that only reflect calm seas, beach nesting or a legal calendar should not count as in-water encounters. Sources for the oldest sites are still under review.</p>
+<h2>Limits</h2>
+<ul>
+<li>The weights are an editorial choice, not a calibrated model.</li>
+<li>Popular sites have more records. Dividing by all records only partly corrects this, and with few records a month can stand out by chance.</li>
+<li>The 10 km radius can mix neighbouring sites.</li>
+<li>Some coordinates are approximate, and some months come only from operators, tourist boards or the press; the list shows each source’s type.</li>
+<li>Rules change: check them before you go.</li>
+</ul>
+<h2>Sources</h2>
+<p>Records: <a href="https://www.gbif.org" rel="noopener">GBIF.org</a> (API query; its date is stored with the data). Seasons: each site has a drop-down list of all its sources with link, organisation, type and date, plus the author where known. Texts are our own summaries.</p>
+<p><a href="./">← Back to the atlas</a></p>
+</section>
 </main>
 </body>
 </html>
