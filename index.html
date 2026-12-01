@@ -6,8 +6,8 @@
   <title>DiveWhen</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta name="robots" content="noindex, nofollow">
-  <script type="module" crossorigin src="./assets/index-CiQSsJN-.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BWxOzow_.css">
+  <script type="module" crossorigin src="./assets/index-BguHS7fZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DCdx4nEY.css">
 </head>
 <body>
   <canvas id="globe" role="img" data-i18n-aria="globe" aria-label="Globo terráqueo interactivo con zonas de buceo"></canvas>
@@ -25,11 +25,15 @@
     <div class="dock">
       <section class="panel card" id="card" hidden role="region" aria-labelledby="cardTitle"></section>
       <p class="sr" id="announce" aria-live="polite"></p>
-      <section class="panel controls" id="controls" data-i18n-aria="filtersLabel" aria-label="Filtros"></section>
+      <div class="side">
+        <nav class="panel menu" id="menu" data-i18n-aria="menuLabel" aria-label="Menú principal"></nav>
+        <section class="panel controls" id="controls" data-i18n-aria="filtersLabel" aria-label="Filtros"></section>
+      </div>
     </div>
   </div>
+  <dialog class="panel credits compare find" id="find" data-i18n-aria="findTitle" aria-label="Buscar en el atlas"></dialog>
   <dialog class="panel credits compare" id="ask" data-i18n-aria="askTitle" aria-label="Pregunta al atlas"></dialog>
-  <dialog class="panel credits compare" id="compare" data-i18n-aria="cmpTitle" aria-label="Comparar precios"></dialog>
+  <dialog class="panel credits compare" id="compare" data-i18n-aria="menuCompare" aria-label="Comparar"></dialog>
   <dialog class="panel credits" id="credits" data-i18n-aria="sources" aria-label="Fuentes y licencias"></dialog>
 </body>
 </html>
