@@ -6,13 +6,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 6198,
-      "excludedNcOrUnknown": 10963,
+      "records": 385,
+      "excludedNcOrUnknown": 10632,
       "excludedEdna": 5,
-      "datasets": 33,
-      "generated": "2026-11-30",
-      "addedCells": 74,
-      "raisedCells": 13
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 6144,
+      "datasets": 32,
+      "generated": "2026-12-01",
+      "addedCells": 35,
+      "raisedCells": 7
     }
   },
   "hammer": {
@@ -24,15 +28,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 13997,
-      "excludedNcOrUnknown": 8695,
+      "records": 1501,
+      "excludedNcOrUnknown": 5295,
       "excludedEdna": 115,
       "excludedFossil": 0,
       "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 15896,
       "datasets": 74,
-      "generated": "2026-11-30",
-      "addedCells": 39,
-      "raisedCells": 19
+      "generated": "2026-12-01",
+      "addedCells": 37,
+      "raisedCells": 16
     }
   },
   "manta": {
@@ -42,11 +48,15 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 8182,
-      "excludedNcOrUnknown": 4177,
+      "records": 757,
+      "excludedNcOrUnknown": 4154,
       "excludedEdna": 135,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 8830,
       "datasets": 47,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 27,
       "raisedCells": 12
     }
@@ -63,8 +73,12 @@
       "records": 255,
       "excludedNcOrUnknown": 1962,
       "excludedEdna": 0,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 20,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 69,
       "raisedCells": 8
     }
@@ -78,14 +92,16 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 36842,
-      "excludedNcOrUnknown": 3232,
+      "records": 893,
+      "excludedNcOrUnknown": 2977,
       "excludedEdna": 66,
       "excludedFossil": 0,
       "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 36204,
       "datasets": 42,
-      "generated": "2026-11-30",
-      "addedCells": 39,
+      "generated": "2026-12-01",
+      "addedCells": 37,
       "raisedCells": 10
     }
   },
@@ -98,15 +114,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 228012,
-      "excludedNcOrUnknown": 9644,
+      "records": 2964,
+      "excludedNcOrUnknown": 1707,
       "excludedEdna": 46,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 37,
-      "generated": "2026-11-30",
-      "addedCells": 23,
-      "raisedCells": 10
+      "excludedMachineId": 0,
+      "excludedTracking": 232985,
+      "datasets": 36,
+      "generated": "2026-12-01",
+      "addedCells": 14,
+      "raisedCells": 2
     }
   },
   "turtle": {
@@ -118,15 +136,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 102275,
-      "excludedNcOrUnknown": 199175,
-      "excludedEdna": 203,
+      "records": 18744,
+      "excludedNcOrUnknown": 88221,
+      "excludedEdna": 215,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 204,
-      "generated": "2026-11-30",
-      "addedCells": 393,
-      "raisedCells": 85
+      "excludedMachineId": 0,
+      "excludedTracking": 351015,
+      "datasets": 257,
+      "generated": "2026-12-01",
+      "addedCells": 123,
+      "raisedCells": 147
     }
   },
   "dolphin": {
@@ -138,15 +158,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 33132,
-      "excludedNcOrUnknown": 160963,
+      "records": 23959,
+      "excludedNcOrUnknown": 170136,
       "excludedEdna": 538,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 407,
-      "generated": "2026-11-30",
-      "addedCells": 750,
-      "raisedCells": 433
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
+      "datasets": 406,
+      "generated": "2026-12-01",
+      "addedCells": 748,
+      "raisedCells": 430
     }
   },
   "nudi": {
@@ -158,15 +180,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 77395,
-      "excludedNcOrUnknown": 158429,
+      "records": 77382,
+      "excludedNcOrUnknown": 158442,
       "excludedEdna": 889,
       "excludedFossil": 0,
       "excludedHomonym": 88494,
-      "datasets": 277,
-      "generated": "2026-11-30",
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
+      "datasets": 275,
+      "generated": "2026-12-01",
       "addedCells": 1107,
-      "raisedCells": 287
+      "raisedCells": 286
     }
   },
   "mola": {
@@ -179,8 +203,12 @@
       "records": 88871,
       "excludedNcOrUnknown": 12855,
       "excludedEdna": 52,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 196,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 75,
       "raisedCells": 128
     }
@@ -194,11 +222,15 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 5407,
-      "excludedNcOrUnknown": 21821,
+      "records": 5004,
+      "excludedNcOrUnknown": 22224,
       "excludedEdna": 380,
-      "datasets": 84,
-      "generated": "2026-11-30",
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
+      "datasets": 83,
+      "generated": "2026-12-01",
       "addedCells": 58,
       "raisedCells": 65
     }
@@ -210,12 +242,16 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 7596,
-      "excludedNcOrUnknown": 13767,
+      "records": 102,
+      "excludedNcOrUnknown": 10819,
       "excludedEdna": 29,
-      "datasets": 9,
-      "generated": "2026-11-30",
-      "addedCells": 10,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 10649,
+      "datasets": 8,
+      "generated": "2026-12-01",
+      "addedCells": 5,
       "raisedCells": 2
     }
   },
@@ -231,8 +267,12 @@
       "records": 71969,
       "excludedNcOrUnknown": 2324,
       "excludedEdna": 61,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 45,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 32,
       "raisedCells": 10
     }
@@ -246,15 +286,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 294904,
-      "excludedNcOrUnknown": 8325,
-      "excludedEdna": 426,
+      "records": 8769,
+      "excludedNcOrUnknown": 11063,
+      "excludedEdna": 657,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 47,
-      "generated": "2026-11-30",
-      "addedCells": 69,
-      "raisedCells": 39
+      "excludedMachineId": 0,
+      "excludedTracking": 460066,
+      "datasets": 49,
+      "generated": "2026-12-01",
+      "addedCells": 72,
+      "raisedCells": 43
     }
   },
   "eagleray": {
@@ -266,13 +308,15 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 9252,
-      "excludedNcOrUnknown": 7231,
+      "records": 1826,
+      "excludedNcOrUnknown": 7238,
       "excludedEdna": 115,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 88,
-      "generated": "2026-11-30",
+      "excludedMachineId": 0,
+      "excludedTracking": 7419,
+      "datasets": 87,
+      "generated": "2026-12-01",
       "addedCells": 72,
       "raisedCells": 33
     }
@@ -284,13 +328,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 51427,
-      "excludedNcOrUnknown": 240043,
-      "excludedEdna": 24,
-      "datasets": 304,
-      "generated": "2026-11-30",
-      "addedCells": 766,
-      "raisedCells": 274
+      "records": 23172,
+      "excludedNcOrUnknown": 268887,
+      "excludedEdna": 25,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 38271,
+      "datasets": 312,
+      "generated": "2026-12-01",
+      "addedCells": 809,
+      "raisedCells": 292
     }
   },
   "sealion": {
@@ -301,10 +349,14 @@
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
       "records": 3190,
-      "excludedNcOrUnknown": 43926,
+      "excludedNcOrUnknown": 43890,
       "excludedEdna": 2,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 36,
       "datasets": 37,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 35,
       "raisedCells": 33
     }
@@ -319,8 +371,12 @@
       "records": 19776,
       "excludedNcOrUnknown": 36506,
       "excludedEdna": 58,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 97,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 96,
       "raisedCells": 125
     }
@@ -334,11 +390,15 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 7767,
-      "excludedNcOrUnknown": 10185,
+      "records": 7313,
+      "excludedNcOrUnknown": 10639,
       "excludedEdna": 223,
-      "datasets": 104,
-      "generated": "2026-11-30",
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
+      "datasets": 103,
+      "generated": "2026-12-01",
       "addedCells": 80,
       "raisedCells": 60
     }
@@ -350,16 +410,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 296926,
-      "excludedNcOrUnknown": 6697,
-      "excludedEdna": 106,
+      "records": 8490,
+      "excludedNcOrUnknown": 6878,
+      "excludedEdna": 111,
       "excludedFossil": 0,
       "excludedHomonym": 0,
       "excludedMachineId": 54,
+      "excludedTracking": 329088,
       "datasets": 67,
       "generated": "2026-12-01",
-      "addedCells": 26,
-      "raisedCells": 39
+      "addedCells": 22,
+      "raisedCells": 37
     }
   },
   "napoleon": {
@@ -372,8 +433,12 @@
       "records": 1427,
       "excludedNcOrUnknown": 3220,
       "excludedEdna": 92,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 28,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 45,
       "raisedCells": 10
     }
@@ -388,8 +453,12 @@
       "records": 0,
       "excludedNcOrUnknown": 0,
       "excludedEdna": 0,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 0,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 0,
       "raisedCells": 0
     }
@@ -403,11 +472,15 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 42288,
-      "excludedNcOrUnknown": 9598,
+      "records": 42285,
+      "excludedNcOrUnknown": 9601,
       "excludedEdna": 198,
-      "datasets": 59,
-      "generated": "2026-11-30",
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
+      "datasets": 58,
+      "generated": "2026-12-01",
       "addedCells": 118,
       "raisedCells": 122
     }
@@ -427,6 +500,7 @@
       "excludedFossil": 0,
       "excludedHomonym": 0,
       "excludedMachineId": 4718,
+      "excludedTracking": 0,
       "datasets": 147,
       "generated": "2026-12-01",
       "addedCells": 229,
@@ -443,8 +517,12 @@
       "records": 8,
       "excludedNcOrUnknown": 1490,
       "excludedEdna": 0,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 6,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 1,
       "raisedCells": 0
     }
@@ -458,15 +536,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 11026,
+      "records": 1323,
       "excludedNcOrUnknown": 1556,
       "excludedEdna": 5,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 55,
-      "generated": "2026-11-30",
-      "addedCells": 52,
-      "raisedCells": 18
+      "excludedMachineId": 0,
+      "excludedTracking": 11883,
+      "datasets": 54,
+      "generated": "2026-12-01",
+      "addedCells": 38,
+      "raisedCells": 15
     }
   },
   "basking": {
@@ -479,12 +559,14 @@
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
       "records": 31066,
-      "excludedNcOrUnknown": 12205,
+      "excludedNcOrUnknown": 10663,
       "excludedEdna": 75,
       "excludedFossil": 0,
       "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 1542,
       "datasets": 143,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 50,
       "raisedCells": 68
     }
@@ -498,15 +580,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 6051,
-      "excludedNcOrUnknown": 32285,
+      "records": 5933,
+      "excludedNcOrUnknown": 32403,
       "excludedEdna": 12,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 128,
-      "generated": "2026-11-30",
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
+      "datasets": 127,
+      "generated": "2026-12-01",
       "addedCells": 565,
-      "raisedCells": 145
+      "raisedCells": 144
     }
   },
   "seal": {
@@ -518,15 +602,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 45004,
-      "excludedNcOrUnknown": 261531,
-      "excludedEdna": 14,
+      "records": 58031,
+      "excludedNcOrUnknown": 242039,
+      "excludedEdna": 22,
       "excludedFossil": 0,
       "excludedHomonym": 0,
-      "datasets": 167,
-      "generated": "2026-11-30",
-      "addedCells": 40,
-      "raisedCells": 67
+      "excludedMachineId": 0,
+      "excludedTracking": 156371,
+      "datasets": 187,
+      "generated": "2026-12-01",
+      "addedCells": 58,
+      "raisedCells": 96
     }
   },
   "parrot": {
@@ -538,13 +624,17 @@
     "generated": "2026-11-08",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 224885,
-      "excludedNcOrUnknown": 60167,
-      "excludedEdna": 3857,
+      "records": 228099,
+      "excludedNcOrUnknown": 62161,
+      "excludedEdna": 3980,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 4333,
       "datasets": 140,
-      "generated": "2026-11-30",
-      "addedCells": 117,
-      "raisedCells": 195
+      "generated": "2026-12-01",
+      "addedCells": 120,
+      "raisedCells": 194
     }
   },
   "mobula": {
@@ -557,8 +647,12 @@
       "records": 653,
       "excludedNcOrUnknown": 1127,
       "excludedEdna": 113,
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
       "datasets": 26,
-      "generated": "2026-11-30",
+      "generated": "2026-12-01",
       "addedCells": 22,
       "raisedCells": 8
     }
@@ -570,11 +664,15 @@
     "generated": "2026-11-30",
     "license": "GBIF, solo registros CC0 1.0 y CC BY 4.0 (filtro en la descarga); ver DOI para citación",
     "obis": {
-      "records": 89728,
-      "excludedNcOrUnknown": 20692,
+      "records": 89697,
+      "excludedNcOrUnknown": 20723,
       "excludedEdna": 1787,
-      "datasets": 90,
-      "generated": "2026-11-30",
+      "excludedFossil": 0,
+      "excludedHomonym": 0,
+      "excludedMachineId": 0,
+      "excludedTracking": 0,
+      "datasets": 89,
+      "generated": "2026-12-01",
       "addedCells": 67,
       "raisedCells": 74
     }
