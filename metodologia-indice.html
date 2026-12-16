@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Índice DiveWhen · método</title>
 <link rel="icon" href="favicon.svg">
@@ -18,10 +18,16 @@
   a { color: var(--acc); }
   section + section { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 32px; }
   nav a { display: inline-block; padding: 6px 0; }
+  /* App de iOS: zonas seguras y botón para volver al atlas (en la web no se ve). */
+  main { padding-top: max(32px, env(safe-area-inset-top)); padding-bottom: max(64px, env(safe-area-inset-bottom)); padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+  .back { display: none; margin-bottom: 12px; padding: 10px 14px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; background: #12303a; color: var(--fg); font: inherit; }
+  html.app .back { display: inline-block; }
 </style>
 </head>
 <body>
 <main>
+<button class="back" type="button" onclick="history.length > 1 ? history.back() : (location.href = 'index.html')">← DiveWhen</button>
+<script>if (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) document.documentElement.classList.add("app");</script>
 <nav class="muted" aria-label="ES / FR / EN"><a href="#es" lang="es">Español</a> · <a href="#fr" lang="fr">Français</a> · <a href="#en" lang="en">English</a></nav>
 <section id="es" lang="es">
 <h1>Índice DiveWhen por punto de buceo</h1>
